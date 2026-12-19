@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "811479443909",
+    "project_id": "sis-7-3a533",
+    "storage_bucket": "sis-7-3a533.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:811479443909:android:490c41993cac6a572bc3ac",
+        "android_client_info": {
+          "package_name": "kz.student.recipebox"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB6LFiJgJErScak-mzjqHcLo1VLq3FuzDs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
